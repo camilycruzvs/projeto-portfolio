@@ -76,31 +76,34 @@
         </div>
     </section>
 
-    <section id="contatos" class="contatos">
-        <h2 class="contatos-titulos">Contatos</h2>
-        <div class="links">
-
-            <a href="https://www.linkedin.com/in/camily-cruz-a096b1401" target="_blank">
-                <i class="fab fa-linkedin"></i>LinkedIn
-            </a>
-
-
-            <a href="https://github.com/camilycruzvs" target="_blank">
-                <i class="fab fa-github"></i>GitHub
-            </a>
-        </div>
-        <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
-            <div class="grupo-form">
-                <input placeholder="Nome" class="campo-form" id="nome">
+    <div class="contatos-localizacao">
+        <section id="contatos" class="contatos">
+            <h2 class="contatos-titulos">Contatos</h2>
+            <div class="links">
+                <a href="#" target="_blank">
+                    <i class="fa-brands fa-instagram"></i></i>Instagram
+                </a>
+                <a href="#" target="_blank">
+                    <i class="fa-solid fa-envelope"></i>E-mail
+                </a>
             </div>
-            <div class="grupo-form">
-                <textarea class="campo-form" placeholder="Digite sua Mensagem" id="mensagem"></textarea>
+            <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+                <div class="grupo-form">
+                    <input placeholder="Nome" class="campo-form" id="nome">
+                </div>
+                <div class="grupo-form">
+                    <textarea class="campo-form" placeholder="Fale sobre seu projeto..." id="mensagem"></textarea>
+                </div>
+                <button type="submit" class="botao-form">Enviar</button>
+            </form>
+        </section>
+        <section class="localizacao">
+            <h2 class="localizacao-titulo">Onde nos Encontrar</h2>
+            <div class="mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1536141.631445429!2d-60.82307406885559!3d-33.80163831856654!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccaf12bb3a9e7%3A0x3d6e9577111e94c2!2sLet%20It%20Be%20Photo%20Studio!5e1!3m2!1spt-BR!2sbr!4v1795727343498!5m2!1spt-BR!2sbr" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
-
-            <button type="submit" class="botao-form">Enviar</button>
-        </form>
-
-    </section>
+        </section>
+    </div>
 
     <script>
         function enviarWhats(event) {
@@ -109,7 +112,7 @@
 
             const nome = document.getElementById('nome').value;
             const mensagem = document.getElementById('mensagem').value;
-            const telefone = '5599984683394'
+            const telefone = '5599912345678'
 
             const texto = `Olá! Me chamo ${nome}, ${mensagem}`
             const msgFormatada = encodeURIComponent(texto)
