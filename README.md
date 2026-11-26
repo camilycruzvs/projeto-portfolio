@@ -1,2 +1,2 @@
-# portfolio
-Meu portfólio pessoal desenvolvido com HTML, CSS e JavaScript, para exibição de projetos, habilidades, informações de contato e experiências em desenvolvimento web.
+# projeto-portfólio
+Site institucional e portfólio profissional desenvolvido para fotógrafos e profissionais de mídia, com o objetivo de apresentar sua trajetória, especialidades, trabalhos realizados, localização e informações de contato.
