@@ -130,20 +130,27 @@ h1 {
 
 .projetos-conteudo {
     display: grid;
-    grid-template-columns: repeat( auto-fit, minmax(300px, 1fr));
-    gap: 2rem;
-    max-width: 1200px;
-    margin: 0 auto;
+    grid-template-columns: repeat( 3, 1fr);
+    gap: 20px;
+    padding: 30px;
 }
 
 .projetos-foto {
-    background: rgba(255, 255, 255, 0.03);
+    width: 350px;
+    border-radius: 5px;
+    border: 2px solid #000;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    pad
+
+   /*/* background: rgba(255, 255, 255, 0.03);
     border-radius: 15px;
     backdrop-filter: blur(5px);
     border: 1px solid var(--vidro);
     overflow: hidden;
     transition: all .3s ease;
     cursor: pointer;
+    */
 }
 
 .projetos-foto:hover {
